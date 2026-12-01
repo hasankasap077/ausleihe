@@ -7,3 +7,5 @@ item_repo = RamItemRepository()
 my_service = LendingService(item_repo)
 cli = cli.CLI(my_service)
 cli.run()
+
+# Wird dass hier gespeichert
