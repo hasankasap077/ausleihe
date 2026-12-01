@@ -9,3 +9,4 @@ cli = cli.CLI(my_service)
 cli.run()
 
 # Wird dass hier gespeichert
+# ja das wird gespeichert
