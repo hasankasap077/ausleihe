@@ -10,3 +10,4 @@ cli.run()
 
 # Wird dass hier gespeichert
 # ja das wird gespeichert
+# Funktioniert es noch oder nicht
