@@ -17,7 +17,9 @@ Ein Werkzeug wird mit Namen erfasst und erhält eine eindeutige ID.
 |---|---|
 | Name „Bohrmaschine“ | Werkzeug erscheint mit ID in der Übersicht. |
 | Name leer | Hinweis erscheint, kein neues Werkzeug. |
-| „Bohrmaschine“ gibt es schon | Hinweis erscheint, kein zweites Werkzeug. |
+| „Bohrmaschine“ gibt es schon, eine zweite wird angelegt | Zweite Bohrmaschine erscheint mit eigener ID (z. B. 1 und 2). |
+
+Gleiche Namen sind erlaubt, weil zwei Nachbarn dasselbe Werkzeug besitzen können. Unterschieden werden Werkzeuge über ihre ID.
 
 ### A2 Werkzeuge anzeigen und finden
 | Beispielfall | Erwartetes Verhalten |
