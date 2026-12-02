@@ -5,7 +5,7 @@ from dataclasses import dataclass
 class Item:
     id: int
     name: str
-    age: int
+    
 
 @dataclass
 class Loan:

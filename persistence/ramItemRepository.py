@@ -5,8 +5,8 @@ class RamItemRepository(ItemRepository):
 
     items: list[Item] = []
 
-    def add_item(self, item_name):
-        self.items.append(item_name)
+    def add_item(self, item: Item):
+        self.items.append(item)
 
-    def get_items(self):
+    def get_items(self) -> list[Item]:
         return self.items
