@@ -10,6 +10,8 @@ class LendingService(LendingAPI):
         self.item_repository = item_repo
 
     def add_item(self, item_name:str) -> None:
+        if item_name.strip() == "":
+            raise ValueError("Werkzeugname darf nicht leer sein")
         new_id = len(self.item_repository.get_items()) + 1
         self.item_repository.add_item(Item(new_id, item_name))
 

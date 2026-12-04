@@ -14,7 +14,10 @@ class CLI:
         while input_command:
             if input_command == "add":
                 item_name = input("Name des Gegenstands: ")
-                self.service.add_item(item_name)
+                try:
+                    self.service.add_item(item_name)
+                except ValueError as Fehler:
+                    print(Fehler) 
             elif input_command == "list":
                 items = self.service.list_items()
                 for item in items:
