@@ -12,4 +12,8 @@ class LendingAPI(Protocol):
     @abstractmethod
     def list_items(self) -> list[Item]:
         raise NotImplementedError()
+
+    @abstractmethod
+    def find_item(self, item_id: int) -> Item | None:
+        raise NotImplementedError()
                 

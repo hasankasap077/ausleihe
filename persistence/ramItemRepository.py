@@ -19,3 +19,10 @@ class RamItemRepository(ItemRepository):
 
     def get_items(self) -> list[Item]:
         return self.items
+
+    def get(self, item_id: int) -> Item | None:
+        for item in self.items:
+            if item.id == item_id:
+                return item
+
+        return None

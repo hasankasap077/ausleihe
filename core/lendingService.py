@@ -17,3 +17,6 @@ class LendingService(LendingAPI):
 
     def list_items(self) -> list[Item]:
         return self.item_repository.get_items()
+
+    def find_item(self, item_id: int) -> Item | None:
+        return self.item_repository.get(item_id)

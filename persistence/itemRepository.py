@@ -11,4 +11,8 @@ class ItemRepository(Protocol):
     @abstractmethod
     def get_items(self) -> list[Item]:
         raise NotImplementedError()
+
+    @abstractmethod
+    def get(self, item_id: int) -> Item | None:
+        raise NotImplementedError()
     
